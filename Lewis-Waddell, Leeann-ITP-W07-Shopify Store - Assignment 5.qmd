@@ -1,0 +1,51 @@
+---
+title: "ITP-W07-Shopify Store - Assignment 5 - Storefront Design and Customer Experience"
+fauthor: "Leeann Lewis-Waddell"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# **Homepage Improvement**
+
+\
+Include screenshots showing your improved homepage. Your homepage should communicate what the store sells and guide customers toward products or collections.
+
+# **Product Page Improvement**
+
+\
+Include screenshots showing at least two improved product pages.
+
+# **Collection Page Improvement**
+
+\
+Include screenshots showing at least one improved collection page.
+
+# **Customer Experience Features**
+
+\
+Identify at least **three customer experience improvements** you made. Examples include clearer product descriptions, improved images, homepage sections, calls to action, navigation, store story, featured products, collection links, or mobile-friendly layout.
+
+# **Customer Journey Reflection**
+
+\
+Write one paragraph explaining how a customer would move through your store from homepage to product discovery.
+
+# **CPP Farm Store Application**
+
+\
+Write one paragraph explaining what CPP Farm Store should consider when designing its online storefront.
+
+# Appendix
+
+-   [GitHub Repo](https://github.com/lewiswaddell/ITP-W07.git)
+
+-   GitHub Pages
