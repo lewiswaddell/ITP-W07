@@ -48,4 +48,4 @@ Write one paragraph explaining what CPP Farm Store should consider when designin
 
 -   [GitHub Repo](https://github.com/lewiswaddell/ITP-W07.git)
 
--   GitHub Pages
+-   [GitHub Pages](https://lewiswaddell.github.io/ITP-W07/)
