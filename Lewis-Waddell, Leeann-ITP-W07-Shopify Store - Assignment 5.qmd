@@ -16,36 +16,95 @@ execute:
 
 # **Homepage Improvement**
 
-\
-Include screenshots showing your improved homepage. Your homepage should communicate what the store sells and guide customers toward products or collections.
+![Original Homepage](images/clipboard-782377496.png)
+
+- Improvements
+
+  - Sticky Menu Header
+
+  - 'Clickable CTA in the Menu Announcement
+
+  - What is UGC University above the fold
+
+  - Button 1: Equipment Collection
+
+  - Button 2: Content Creator Planner
+
+![Revised Homepage](images/clipboard-2553141863.png)
 
 # **Product Page Improvement**
 
-\
-Include screenshots showing at least two improved product pages.
+![Original Tote Page](images/clipboard-3853556211.png)
+
+![Revised product page](images/clipboard-3041189771.png)
+
+![Revised planner (product) page](images/clipboard-1416787325.png)
+
+![Product suggestions](images/clipboard-1372986369.png)
+
+- Improvements
+
+  - Lifestyle images to show product scale
+
+  - Buyer reviews (unseen due to inability to add test review)
+
+  - Related products at the bottom of the page
 
 # **Collection Page Improvement**
 
-\
-Include screenshots showing at least one improved collection page.
+![Original Equipment Collection Page](images/clipboard-792359292.png)
+
+![Updated collections admin](images/clipboard-813408260.png)\
+Updated collections admin
+
+- Improvements
+
+  - Added collections banner
+
+  - Optimized collection description
+
+  - Sorted by best selling
 
 # **Customer Experience Features**
 
-\
-Identify at least **three customer experience improvements** you made. Examples include clearer product descriptions, improved images, homepage sections, calls to action, navigation, store story, featured products, collection links, or mobile-friendly layout.
+- Sticky Menu Header
+
+- 'Clickable CTA in the Menu Announcement
+
+- What is UGC University above the fold
+
+- Button 1: Equipment Collection
+
+- Button 2: Content Creator Planner
+
+- Collections sorted by best selling
+
+- Customer reviews
+
+- Optimized for mobile
 
 # **Customer Journey Reflection**
 
-\
-Write one paragraph explaining how a customer would move through your store from homepage to product discovery.
+A customer arrives at UGC University and immediately sees a sticky menu header with a clickable CTA in the announcement bar, along with the "What is UGC University" section above the fold explaining what the store sells and who it's for. From there, they can choose one of two buttons, Equipment Collection or Content Creator Planner, based on whether they want gear or digital tools.
+
+Clicking Equipment takes them to a collection page with its own banner and description, sorted by best selling, so they immediately see the most popular items first. Browsing the grid, they can click into a product page where lifestyle images show the item at real scale, customer reviews build trust, and a related products section at the bottom keeps them browsing instead of leaving the site.
+
+Because the layout is optimized for mobile, this same path works whether the customer is shopping on a phone or a desktop. By the time they reach checkout, they have moved through a guided path from homepage to collection to product, with context, social proof, and clear next steps at every stage.
 
 # **CPP Farm Store Application**
 
-\
-Write one paragraph explaining what CPP Farm Store should consider when designing its online storefront.
+The Farm Store's priority is designing the storefront around the gift basket purchase experience specifically, since that is the client's main lever for driving online inventory sales.
+
+The homepage should feature gift baskets prominently with a clear CTA, similar to the Equipment Collection button on UGC University, so a visitor can go from landing on the site to browsing baskets in one click instead of searching through general produce categories. The gift basket collection page needs its own description explaining what makes each basket appealing as a gift, seasonal availability, and what's included, plus a banner image that sets the right tone, since gift buyers are shopping on presentation and occasion rather than just price.
+
+Individual basket product pages should use lifestyle images showing the basket assembled and gifted, not just a plain product shot, along with clear contents lists and any customization options, since gift shoppers need to feel confident about what the recipient will actually receive.
+
+Adding customer reviews would also matter more here than for individual produce items, since trust signals are especially important when someone is buying a gift sight unseen for another person.
+
+Since holiday and occasion-driven gift shopping often happens last minute and on mobile, a mobile-optimized, guided path from homepage to basket collection to product to checkout is essential to actually convert that browsing interest into completed online orders rather than losing the customer partway through.
 
 # Appendix
 
--   [GitHub Repo](https://github.com/lewiswaddell/ITP-W07.git)
+- [GitHub Repo](https://github.com/lewiswaddell/ITP-W07.git)
 
--   [GitHub Pages](https://lewiswaddell.github.io/ITP-W07/)
+- [GitHub Pages](https://lewiswaddell.github.io/ITP-W07/)
